@@ -1,0 +1,20 @@
+{
+	"compilerOptions": {
+		"allowJs": true,
+		"skipLibCheck": true,
+		"allowSyntheticDefaultImports": true,
+		"noImplicitAny": true,
+		"sourceMap": true,
+		"outDir": "dist",
+		"resolveJsonModule": true,
+		"target": "es2023",
+		"module": "esnext",
+		"esModuleInterop": true,
+		"moduleResolution": "bundler",
+		"strict": true,
+		"paths": {
+			"@/*": ["./src/*"]
+		},
+		// "ignoreDeprecations": "6.0"
+	}
+}
